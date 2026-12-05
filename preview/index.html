@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preview Local · Cloudflare Outage Worker</title>
+</head>
+<body style="background:#090709;color:#fdf7f2;font-family:system-ui,sans-serif;padding:2rem;">
+  <p>Carregando preview do Cloudflare Worker...</p>
+  <script type="module">
+    import worker from "../src/index.js";
+
+    const currentUrl = new URL(window.location.href);
+    if (!currentUrl.searchParams.has("preview_error")) {
+      currentUrl.searchParams.set("preview_error", "1033");
+    }
+
+    const mockRequest = new Request(currentUrl.toString(), {
+      method: "GET",
+      headers: {
+        "cf-ray": "8f1234567890abcd-GRU"
+      }
+    });
+
+    const mockEnv = {
+      SITE_NAME: "Soulares Homelab",
+      ENABLE_PREVIEW: "true",
+      RESPONSE_STATUS: "503",
+      ENABLE_GIFS: "true",
+      ASSET_PREFIX: "../public"
+    };
+
+    const mockCtx = {
+      waitUntil() {}
+    };
+
+    const response = await worker.fetch(mockRequest, mockEnv, mockCtx);
+    const html = await response.text();
+
+    document.open();
+    document.write(html);
+    document.close();
+  </script>
+</body>
+</html>

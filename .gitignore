@@ -1,0 +1,13 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+
+# Wrangler & local secrets
+.wrangler/
+.dev.vars
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

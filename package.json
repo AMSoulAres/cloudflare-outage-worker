@@ -1,0 +1,15 @@
+{
+  "name": "cloudflare-outage-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker para substituir telas padrão de erro (Error 1033 / 500) por uma página humorada em dark mode quente.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}
