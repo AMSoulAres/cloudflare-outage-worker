@@ -2,8 +2,6 @@
 
 Worker leve e sem etapa de build (pure ES Modules) para **substituir as telas padrão da Cloudflare no plano Free** quando o túnel cai (**Error 1033 / HTTP `530`**) ou quando o túnel está conectado mas a VM/serviço interno caiu (**HTTP `500`**, `502`, `503`, `504` e `520`–`526`).
 
-Visual dark minimalista com cores quentes, código do erro em destaque, título do cenário, mensagens humoradas rotativas e botão para alternar desculpas.
-
 ---
 
 ## Como funciona na prática

@@ -56,7 +56,7 @@ export const SCENARIOS = {
     badge: "ERROR 1033 · TÚNEL OFFLINE",
     displayCode: "1033",
     httpLabel: "HTTP 530",
-    title: "Túnel indisponível.",
+    title: "Túnel indisponível. Servidor offline",
   },
   500: {
     id: "vm-500",
@@ -70,14 +70,14 @@ export const SCENARIOS = {
     badge: "ERRO 502 · ORIGEM INACESSÍVEL",
     displayCode: "502",
     httpLabel: "HTTP 502",
-    title: "Tenha paciência, irmão."
+    title: "Avisa o técmico"
   },
   504: {
     id: "timeout-504",
     badge: "ERRO 504 · TEMPO ESGOTADO",
     displayCode: "504",
     httpLabel: "HTTP 504",
-    title: "Servidor perdeu o busão."
+    title: "Servidor perdeu o busão. Timeout"
   }
 };
 

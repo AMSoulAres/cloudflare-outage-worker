@@ -3,7 +3,9 @@
   "name": "homelab-error-page",
   "main": "src/index.js",
   "compatibility_date": "2026-12-02",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
   "assets": {
     "directory": "./public",
     "not_found_handling": "none"
@@ -23,7 +25,7 @@
     "SITE_NAME": "Homelab",
     "INTERCEPT_STATUSES": "500,502,503,504,520,521,522,523,524,525,526,530",
     "RESPONSE_STATUS": "503",
-    "ENABLE_PREVIEW": "true",
+    "ENABLE_PREVIEW": "false",
     "ENABLE_GIFS": "true"
   }
 }
