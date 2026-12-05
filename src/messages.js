@@ -70,7 +70,7 @@ export const SCENARIOS = {
     badge: "ERRO 502 · ORIGEM INACESSÍVEL",
     displayCode: "502",
     httpLabel: "HTTP 502",
-    title: "Avisa o técmico"
+    title: "Avisa o técnico"
   },
   504: {
     id: "timeout-504",
